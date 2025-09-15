@@ -1,0 +1,11 @@
+robot:
+  - kinematics: {name: diff}
+    state: [5.0, 2.0, 0.0]
+    shape: {name: 'circle', radius: 0.2}
+    behavior:
+      name: move_circle
+      R: 3.0
+      omega: 0.3
+    plot:
+      show_trajectory: true
+      show_goal: false
